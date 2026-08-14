@@ -1,0 +1,5 @@
+{
+  "wiki_dir": "/path/to/your/vault/llm-wiki",
+  "raw_dir": "/path/to/your/vault/raw",
+  "layout": "可选。已有目录结构时，一句话描述归档约定，如：按主题分目录，资料页放 notes/，人物页放 people/"
+}
